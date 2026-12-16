@@ -1,0 +1,37 @@
+{
+    "name": "Avgurenok.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:9e24947de15b9834991c9d8411ea37cf",
+        "GUID:84651a3751eca9349aac36a66bba901b",
+        "GUID:69448af7b92c7f342b298e06a37122aa",
+        "GUID:6546d7765b4165b40850b3667f981c26",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:10158feecf7a65f429d81837de81da8c",
+        "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+        "GUID:252b167895037fd41884233fb6ef9a5f",
+        "GUID:15fc0a57446b3144c949da3e2b9737a9",
+        "GUID:3eae0364be2026648bf74846acb8a731",
+        "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+        "GUID:c579267770062bf448e75eb160330b7f",
+        "GUID:ad968d605628d06499b62cdc30f11cf8",
+        "GUID:9f4f5bf029cebb64f983b7bdc29f62a1",
+        "GUID:1491147abca9d7d4bb7105af628b223e",
+        "GUID:e0ab5fc67118bda44bb50f2089432089",
+        "GUID:457c432c481de004dbece36e7e9ed2d7",
+        "GUID:d5805b7b04673d1469a3c29d3ca6390c",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:f8c64bb88d959406689053ae3f31183d"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Avgurenok.Boot",
+    "rootNamespace": "",
+    "references": [
+        "GUID:10158feecf7a65f429d81837de81da8c",
+        "GUID:809e120322b2f2c44bc66a69d6e94704",
+        "GUID:814dd1a84ba40c1439bc5c58712905d5",
+        "GUID:e0cd26848372d4e5c891c569017e11f1",
+        "GUID:1491147abca9d7d4bb7105af628b223e",
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:252b167895037fd41884233fb6ef9a5f",
+        "GUID:d5805b7b04673d1469a3c29d3ca6390c",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

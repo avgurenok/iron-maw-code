@@ -1,0 +1,19 @@
+{
+    "name": "NullReferenceDetectionEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:a8998cbc729543b4f985eab426e39695",
+        "GUID:10158feecf7a65f429d81837de81da8c"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

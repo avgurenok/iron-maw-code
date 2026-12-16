@@ -1,0 +1,18 @@
+{
+    "name": "SerializeInterfaceEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:10158feecf7a65f429d81837de81da8c"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
